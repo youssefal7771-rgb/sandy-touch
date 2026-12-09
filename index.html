@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لمسة ساندي | ميكب ناعم وتوصيل لكل مصر</title>
+<meta name="description" content="لمسة ساندي: ميكب ناعم وألوان هادية بأسعار في المتناول. اختاري منتجاتك واطلبي على واتساب، والتوصيل لكل محافظات مصر.">
+<meta name="theme-color" content="#fff8f6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="لمسة ساندي">
+<meta property="og:description" content="ميكب ناعم وألوان هادية — اطلبي على واتساب.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23E76F94'/%3E%3Ctext x='32' y='44' font-size='36' font-family='serif' text-anchor='middle' fill='%23fff'%3E%D8%B3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fff8f6;
+    --pink-1:#ffedf2;
+    --pink-2:#ffd9e4;
+    --rose:#e76f94;
+    --rose-deep:#c24e77;
+    --plum:#5b1f35;
+    --ink:#3b2229;
+    --muted:#8a6b75;
+    --line:rgba(91,31,53,.10);
+    --radius:22px;
+    --shadow-sm:0 6px 18px rgba(91,31,53,.06);
+    --shadow-md:0 22px 48px -22px rgba(91,31,53,.32);
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;
+    font-weight:400;
+    font-size:17px;
+    line-height:1.75;
+    overflow-x:hidden;
+  }
+  html[lang="en"] body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:16.5px;
+    line-height:1.7;
+  }
+  h1,h2,h3,h4{font-family:"El Messiri","Tajawal",serif;font-weight:600;line-height:1.35;margin:0;letter-spacing:0}
+  html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,html[lang="en"] h4{
+    font-family:"Playfair Display",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.2;
+  }
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  ul{margin:0;padding:0;list-style:none}
+
+  .container{width:min(1140px,100% - 40px);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,248,246,.82);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  .site-head.stuck{border-bottom-color:var(--line);box-shadow:0 8px 24px -18px rgba(91,31,53,.5)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+  .brand{display:flex;align-items:center;gap:10px;min-width:0}
+  .brand-mark{
+    width:42px;height:42px;flex:none;border-radius:14px;
+    background:linear-gradient(140deg,#f7a6bd,var(--rose) 55%,var(--rose-deep));
+    color:#fff;display:grid;place-items:center;
+    font-family:"El Messiri",serif;font-size:22px;font-weight:700;
+    box-shadow:0 8px 18px -8px rgba(194,78,119,.7);
+  }
+  html[lang="en"] .brand-mark{font-family:"Playfair Display",serif;font-size:19px}
+  .brand-name{font-family:"El Messiri",serif;font-size:19px;font-weight:600;line-height:1.2;display:block}
+  html[lang="en"] .brand-name{font-family:"Playfair Display",serif;font-size:18px;white-space:nowrap}
+  .brand-sub{display:block;font-family:"Tajawal",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--muted);font-weight:500}
+  .nav-links{display:none;gap:28px;font-size:15px;font-weight:500;color:#6b4a56}
+  .nav-links a{position:relative;padding-block:6px}
+  .nav-links a::after{
+    content:"";position:absolute;inset-inline:0;bottom:0;height:1.5px;border-radius:2px;
+    background:var(--rose);transform:scaleX(0);transform-origin:right;
+    transition:transform .35s cubic-bezier(.2,.7,.3,1);
+  }
+  html[lang="en"] .nav-links a::after{transform-origin:left}
+  .nav-links a:hover::after{transform:scaleX(1)}
+  .head-right{display:flex;align-items:center;gap:8px;flex:none}
+
+  /* language toggle */
+  .lang-toggle{
+    display:inline-flex;align-items:center;padding:3px;border-radius:999px;
+    background:rgba(255,255,255,.8);border:1px solid rgba(91,31,53,.12);
+  }
+  .lang-toggle button{
+    appearance:none;border:0;background:transparent;cursor:pointer;
+    font-family:"Tajawal",system-ui,sans-serif;font-size:12.5px;font-weight:700;
+    color:#8a6b75;padding:6px 11px;border-radius:999px;line-height:1;
+    transition:background-color .25s ease,color .25s ease;
+  }
+  .lang-toggle button.is-active{background:var(--plum);color:#fff}
+  .lang-toggle button:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    border-radius:999px;padding:13px 24px;font-family:"Tajawal",system-ui,sans-serif;
+    font-size:15px;font-weight:700;line-height:1;border:1px solid transparent;
+    cursor:pointer;transition:transform .25s ease, box-shadow .25s ease, background-color .25s ease, color .25s ease;
+    white-space:nowrap;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{
+    background:linear-gradient(135deg,#ef8aa9,var(--rose) 45%,var(--rose-deep));
+    color:#fff;box-shadow:0 14px 28px -14px rgba(194,78,119,.85);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(194,78,119,.95)}
+  .btn-ghost{background:rgba(255,255,255,.75);color:var(--plum);border-color:rgba(91,31,53,.14)}
+  .btn-ghost:hover{transform:translateY(-2px);background:#fff;box-shadow:var(--shadow-sm)}
+  .btn-sm{padding:11px 18px;font-size:14px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;padding-block:clamp(34px,7vw,72px) clamp(48px,9vw,96px)}
+  .hero-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75}
+  .blob-a{
+    width:58vw;height:58vw;max-width:620px;max-height:620px;
+    background:radial-gradient(circle at 35% 35%,#ffd0de,#ffe7ee 60%,transparent 72%);
+    inset-block-start:-18%;inset-inline-start:-12%;
+    animation:float-a 22s ease-in-out infinite alternate;
+  }
+  .blob-b{
+    width:48vw;height:48vw;max-width:520px;max-height:520px;
+    background:radial-gradient(circle at 60% 40%,#ffe2c9,#fff1e6 60%,transparent 74%);
+    inset-block-end:-22%;inset-inline-end:-10%;
+    animation:float-b 26s ease-in-out infinite alternate;
+  }
+  @keyframes float-a{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(4%,6%,0) scale(1.08)}}
+  @keyframes float-b{from{transform:translate3d(0,0,0) scale(1.05)}to{transform:translate3d(-5%,-4%,0) scale(.96)}}
+
+  .bg-word{
+    position:absolute;inset-block-start:4%;inset-inline-start:50%;
+    transform:translate3d(-50%,0,0);
+    font-family:"El Messiri",serif;font-weight:700;
+    font-size:clamp(88px,26vw,360px);
+    line-height:1;white-space:nowrap;
+    color:transparent;
+    -webkit-text-stroke:1.5px rgba(199,90,124,.16);
+    opacity:.9;z-index:0;pointer-events:none;
+    animation:drift 28s ease-in-out infinite alternate;
+  }
+  html[lang="en"] .bg-word{font-family:"Playfair Display",serif;font-size:clamp(70px,19vw,260px)}
+  @keyframes drift{
+    from{transform:translate3d(-52%,0,0) scale(1);opacity:.55}
+    to{transform:translate3d(-46%,2.5%,0) scale(1.05);opacity:.95}
+  }
+
+  .hero-inner{position:relative;z-index:1;display:grid;gap:clamp(28px,5vw,52px);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:700;letter-spacing:.16em;
+    color:var(--rose-deep);background:rgba(255,255,255,.72);
+    border:1px solid rgba(231,111,148,.28);border-radius:999px;
+    padding:7px 15px;margin-bottom:20px;
+  }
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rose)}
+  .hero h1{font-size:clamp(38px,9vw,68px);font-weight:700}
+  html[lang="en"] .hero h1{font-size:clamp(36px,8vw,62px)}
+  .hero h1 .accent{
+    background:linear-gradient(120deg,var(--rose) 10%,#d24a7a 60%,#a83565);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-lead{margin-top:18px;font-size:clamp(16px,4.2vw,19px);color:#6b4a56;max-width:34ch;font-weight:400}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-note{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:13.5px;color:var(--muted)}
+  .hero-note svg{width:16px;height:16px;color:var(--rose-deep);flex:none}
+
+  .hero-media{position:relative}
+  .hero-figure{
+    position:relative;margin:0;border-radius:30px;overflow:hidden;
+    background:var(--pink-2);box-shadow:var(--shadow-md);
+    border:1px solid rgba(255,255,255,.7);
+    animation:float-soft 9s ease-in-out infinite alternate;
+  }
+  .hero-figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  @keyframes float-soft{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-10px,0)}}
+  .hero-badge{
+    position:absolute;inset-block-end:-14px;inset-inline-start:14px;
+    display:flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,.92);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.9);
+    border-radius:16px;padding:10px 16px;box-shadow:var(--shadow-sm);
+    font-size:13px;font-weight:500;color:var(--plum);
+  }
+  .hero-badge b{font-weight:700;color:var(--rose-deep)}
+
+  /* ---------- ticker ---------- */
+  .ticker{
+    background:linear-gradient(100deg,var(--plum),#7a2b47 55%,var(--plum));
+    color:#ffdbe6;overflow:hidden;padding-block:11px;direction:ltr;
+    border-block:1px solid rgba(255,255,255,.08);
+  }
+  .ticker-track{display:flex;width:max-content;animation:slide 34s linear infinite}
+  .ticker-track span{
+    padding-inline:26px;font-size:13px;font-weight:500;letter-spacing:.06em;
+    display:inline-flex;align-items:center;gap:26px;white-space:nowrap;
+  }
+  .ticker-track span::after{content:"✧";color:#f19bb5;font-size:12px}
+  @keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+  /* ---------- sections ---------- */
+  section{position:relative}
+  .section{padding-block:clamp(52px,10vw,96px)}
+  .section-head{max-width:56ch;margin-bottom:clamp(26px,5vw,44px)}
+  .kicker{
+    display:block;font-size:12px;font-weight:700;letter-spacing:.2em;
+    color:var(--rose-deep);margin-bottom:12px;
+  }
+  .section-head h2{font-size:clamp(26px,6.4vw,40px);color:var(--plum)}
+  .section-head p{margin-top:12px;color:var(--muted);font-size:16px}
+
+  /* ---------- products ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .card{
+    background:#fff;border:1px solid rgba(91,31,53,.07);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    display:flex;flex-direction:column;
+    transition:transform .4s cubic-bezier(.2,.7,.3,1), box-shadow .4s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+  .card-media{position:relative;overflow:hidden;background:var(--pink-1)}
+  .card-media img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+  .card:hover .card-media img{transform:scale(1.055)}
+  .card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .card-body h3{font-size:16.5px;color:var(--plum)}
+  html[lang="en"] .card-body h3{font-size:16px}
+  .card-body .note{font-size:13.5px;color:var(--muted);line-height:1.6;flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+  .price{font-family:"El Messiri",serif;font-size:17px;font-weight:700;color:var(--rose-deep);white-space:nowrap}
+  html[lang="en"] .price{font-family:"Playfair Display",serif;font-size:16px}
+  .price small{font-family:"Tajawal",system-ui,sans-serif;font-size:12px;font-weight:500;color:var(--muted);margin-inline-start:3px}
+  .order-link{
+    display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;
+    color:var(--plum);background:var(--pink-1);border-radius:999px;padding:8px 13px;
+    transition:background-color .25s ease,color .25s ease,transform .25s ease;
+  }
+  .order-link svg{width:14px;height:14px}
+  .order-link:hover{background:var(--rose);color:#fff;transform:translateY(-1px)}
+  .demo-note{
+    display:inline-flex;align-items:center;gap:7px;margin-top:16px;
+    font-size:12.5px;color:var(--muted);background:rgba(255,255,255,.7);
+    border:1px dashed rgba(199,90,124,.35);border-radius:999px;padding:6px 14px;
+  }
+
+  /* ---------- about ---------- */
+  .about-wrap{display:grid;gap:clamp(24px,4vw,44px);align-items:center}
+  .about-card{
+    background:linear-gradient(160deg,#fff,#fff3f6 65%,#ffe8ef);
+    border:1px solid rgba(255,255,255,.9);border-radius:30px;
+    padding:clamp(24px,5vw,44px);box-shadow:var(--shadow-sm);
+  }
+  .about-card h2{font-size:clamp(25px,6vw,36px);color:var(--plum);margin-bottom:16px}
+  .about-card p{color:#6b4a56;font-size:16.5px;margin-bottom:12px}
+  .about-list{display:grid;gap:12px;margin-top:22px}
+  .about-list li{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:var(--plum)}
+  .about-list li::before{
+    content:"";flex:none;width:20px;height:20px;margin-top:5px;border-radius:50%;
+    background:
+      radial-gradient(circle at 50% 50%,#fff 0 3px,transparent 3.5px),
+      linear-gradient(140deg,#f7a6bd,var(--rose-deep));
+  }
+  .about-side{position:relative;border-radius:30px;overflow:hidden;box-shadow:var(--shadow-md);background:var(--pink-1)}
+  .about-side img{width:100%;aspect-ratio:1/1;object-fit:cover}
+
+  /* ---------- contact ---------- */
+  .contact-card{
+    position:relative;overflow:hidden;border-radius:32px;
+    background:linear-gradient(150deg,#5b1f35,#7d2c4b 60%,#a23c60);
+    color:#fff;padding:clamp(28px,6vw,56px);
+    box-shadow:0 30px 60px -30px rgba(91,31,53,.75);
+  }
+  .contact-card::before{
+    content:"";position:absolute;inset-block-start:-40%;inset-inline-start:-10%;
+    width:52%;padding-block-start:52%;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,182,205,.35),transparent 70%);
+    animation:float-a 20s ease-in-out infinite alternate;
+  }
+  .contact-inner{position:relative;z-index:1;display:grid;gap:26px}
+  .contact-card h2{font-size:clamp(26px,6.4vw,38px);color:#fff}
+  .contact-card p{color:#f6dbe4;font-size:16.5px;max-width:42ch;margin-top:12px}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .contact-card .btn-primary{background:#fff;color:var(--rose-deep);box-shadow:0 16px 30px -18px rgba(0,0,0,.6)}
+  .contact-card .btn-primary:hover{background:#fff;transform:translateY(-2px)}
+  .contact-phone{
+    display:inline-flex;align-items:center;gap:9px;font-size:17px;font-weight:700;
+    color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:12px 20px;
+    transition:background-color .25s ease;direction:ltr;
+  }
+  .contact-phone:hover{background:rgba(255,255,255,.12)}
+  .contact-phone svg{width:17px;height:17px}
+  .contact-meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13.5px;color:#f0cbd7}
+  .contact-meta span{display:inline-flex;align-items:center;gap:7px}
+  .contact-meta svg{width:15px;height:15px;color:#ffb6cd}
+
+  /* ---------- footer ---------- */
+  .site-foot{padding-block:34px 40px;border-top:1px solid var(--line)}
+  .foot-inner{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;font-size:13.5px;color:var(--muted)}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:var(--plum);font-weight:600}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translate3d(0,20px,0);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+  .reveal.is-in{opacity:1;transform:none}
+
+  @media (min-width:700px){
+    body{font-size:18px}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card-body h3{font-size:18px}
+    .contact-inner{grid-template-columns:1.1fr .9fr;align-items:center}
+  }
+  @media (min-width:760px){
+    .nav-links{display:flex}
+  }
+  @media (max-width:559px){
+    .btn-label{display:none}
+    .head-right .btn-sm{padding:11px 12px}
+    .brand-sub{display:none}
+  }
+  @media (min-width:960px){
+    .hero-inner{grid-template-columns:1.05fr .95fr}
+    .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+    .about-wrap{grid-template-columns:1.15fr .85fr}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition-duration:.001ms!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="container nav">
+    <a class="brand" href="#top" data-i18n-aria="brand.aria" aria-label="لمسة ساندي - الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">س</span>
+      <span>
+        <span class="brand-name" data-i18n="brand.name">لمسة ساندي</span>
+        <span class="brand-sub" data-i18n="brand.sub">MAKEUP &amp; GLOW</span>
+      </span>
+    </a>
+    <nav class="nav-links" data-i18n-aria="nav.aria" aria-label="روابط الصفحة">
+      <a href="#products" data-i18n="nav.products">المنتجات</a>
+      <a href="#about" data-i18n="nav.about">عن البراند</a>
+      <a href="#contact" data-i18n="nav.order">اطلبي</a>
+    </nav>
+    <div class="head-right">
+      <div class="lang-toggle" role="group" data-i18n-aria="lang.aria" aria-label="اللغة / Language">
+        <button type="button" data-lang="ar" class="is-active">ع</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn-primary btn-sm js-wa" href="#" data-wa-key="wa.ask">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.8c0 4.52-3.68 8.19-8.1 8.19Zm4.5-6.13c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.03 2.59.12.17 1.75 2.79 4.25 3.81.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+        <span class="btn-label" data-i18n="nav.wa">اطلبي على واتساب</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="bg-word" id="bgWord">لمسة ساندي</span>
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="hero.eyebrow">ميكب · عناية · هدايا</span>
+        <h1 id="heroTitle" data-i18n-html="hero.title">ميكب ناعم،<br>بلمسة <span class="accent">ساندي</span></h1>
+        <p class="hero-lead" data-i18n="hero.lead">منتجات مختارة واحدة واحدة، ألوان هادية تنفع كل يوم، وأسعار في المتناول. اختاري اللي يعجبك وابعتيلي على واتساب.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary js-wa" href="#" data-wa-key="wa.order">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.8c0 4.52-3.68 8.19-8.1 8.19Zm4.5-6.13c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.03 2.59.12.17 1.75 2.79 4.25 3.81.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+            <span data-i18n="hero.cta1">اطلبي على واتساب</span>
+          </a>
+          <a class="btn btn-ghost" href="#products" data-i18n="hero.cta2">شوفي المنتجات</a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+          <span data-i18n="hero.delivery">توصيل لكل محافظات مصر</span>
+        </p>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-figure">
+          <img src="assets/hero.jpg" width="1200" height="900" data-i18n-alt="hero.alt" alt="مجموعة ميكب من لمسة ساندي: باليت ظلال، أحمر شفاه، كريم أساس وبلاشر على خلفية وردية" fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <span data-i18n="hero.badgeLabel">الأكثر طلبًا</span><b data-i18n="hero.badgeValue">بلاشر وردي</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span data-i18n="tick.1">توصيل لكل محافظات مصر</span><span data-i18n="tick.2">أسعار في المتناول</span><span data-i18n="tick.3">اطلبي على واتساب</span><span data-i18n="tick.4">هدايا بتغليف حلو</span>
+      <span data-i18n="tick.1">توصيل لكل محافظات مصر</span><span data-i18n="tick.2">أسعار في المتناول</span><span data-i18n="tick.3">اطلبي على واتساب</span><span data-i18n="tick.4">هدايا بتغليف حلو</span>
+    </div>
+  </div>
+
+  <section class="section" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker" data-i18n="products.kicker">المنتجات</span>
+        <h2 id="productsTitle" data-i18n="products.title">اختاري اللي يعجبك</h2>
+        <p data-i18n="products.sub">كل منتج بنختاره ونجربه قبل ما ينزل. الأسعار بالجنيه المصري، والطلب على واتساب في خطوتين.</p>
+      </div>
+      <div class="grid" id="productGrid"></div>
+      <p class="demo-note reveal" data-i18n="products.demo">الأسعار والصور مبدئية وبتتحدث قريب.</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container about-wrap">
+      <div class="about-card reveal">
+        <span class="kicker" data-i18n="about.kicker">عن البراند</span>
+        <h2 id="aboutTitle" data-i18n="about.title">لمسة ساندي</h2>
+        <p data-i18n="about.p1">بدأت من حب بسيط للميكب: إنك تلاقي حاجة ناعمة وسعرها معقول من غير ما تحتاري في المحلات.</p>
+        <p data-i18n="about.p2">ساندي بتختار كل منتج بنفسها، بتجربه الأول، وبتحب تساعدك تختاري اللي يليق على لون بشرتك ومناسبتك.</p>
+        <ul class="about-list">
+          <li data-i18n="about.b1">منتجات مختارة واحدة واحدة، مفيش حاجة بنزلها من غير ما تتجرب.</li>
+          <li data-i18n="about.b2">ألوان هادية تنفع كل يوم، ودرجات أقوى لو عايزة لوك مسائي.</li>
+          <li data-i18n="about.b3">محتاجة نصيحة؟ كلمينا على واتساب وإحنا نساعدك تختاري.</li>
+        </ul>
+      </div>
+      <div class="about-side reveal">
+        <img src="assets/palette.jpg" width="900" height="900" data-i18n-alt="about.alt" alt="باليت ظلال عيون بدرجات دافية من لمسة ساندي" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-inner">
+          <div>
+            <span class="kicker" style="color:#ffb6cd" data-i18n="contact.kicker">اطلبي</span>
+            <h2 id="contactTitle" data-i18n="contact.title">ابعتيلي على واتساب</h2>
+            <p data-i18n="contact.lead">اكتبي المنتجات اللي عايزاها والكمية، وإحنا نأكد الطلب والسعر والتوصيل معاكي على طول.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary js-wa" href="#" data-wa-key="wa.order">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.8c0 4.52-3.68 8.19-8.1 8.19Zm4.5-6.13c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.03 2.59.12.17 1.75 2.79 4.25 3.81.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+              <span data-i18n="contact.cta">اطلبي دلوقتي</span>
+            </a>
+            <a class="contact-phone js-tel" href="tel:+201125293322">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.5a12 12 0 0 0 6.4 6.4l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3Z"/></svg>
+              <span>01125293322</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-meta" style="margin-top:26px">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="contact.hours">بنرد من 12 الظهر لـ 10 بالليل</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg><span data-i18n="contact.delivery">التوصيل لكل محافظات مصر</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-inner">
+    <span class="foot-brand"><span class="brand-mark" style="width:32px;height:32px;border-radius:10px;font-size:17px" aria-hidden="true">س</span><span data-i18n="brand.name">لمسة ساندي</span></span>
+    <span data-i18n-html="footer.rights">© 2026 لمسة ساندي — كل الحقوق محفوظة.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

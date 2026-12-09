@@ -33,3 +33,8 @@ Local preview: `python3 -m http.server` من جوه الفولدر.
 
 > ملاحظة: صور المنتجات محفوظة كملفات `.svg` جواها الصورة نفسها. لو عندك صور حقيقية، ارفعها في `assets/` وغيّر المسار في `products` جوه `app.js`.
 > Note: the product images are `.svg` files that wrap the photo. To use real photos, upload them into `assets/` and change the path in the `products` array in `app.js`.
+
+## الروابط · Links
+
+- GitHub: https://github.com/youssefal7771-rgb/sandy-touch
+- Live: https://sandy-touch.vercel.app
